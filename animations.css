@@ -1,0 +1,63 @@
+img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        display: block;
+        margin: 20px auto;
+}
+
+@keyframes colorChange {
+    0% {background-color: red;}
+    50% {background-color: yellow;}
+    100% {background-color: red;}
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation: colorChange 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(25px);}
+    50% {transform: translateY(-12px);}
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    animation: bounce 1s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: rotate 1s linear infinite;
+}
+
+@keyframes hovering {
+    0%, 100% { transform: translateY(0px);}
+    50% {transform: translateY(-30px);}
+}
+
+.hoverer {
+    animation: hovering 1s linear infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
